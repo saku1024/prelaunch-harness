@@ -6,6 +6,8 @@ L Harness の用意と、最後の管理画面での操作(有効化、日時の
 
 作: 櫻井大輔 / MIT License
 
+相談: [相談フォーム](https://kashidai-soudan.pages.dev/) / X: [@kashidai_pd](https://x.com/kashidai_pd)
+
 このハーネスは L Harness の作者(GitHub 上の Shudesu さん)とも、LINEヤフー株式会社とも関係のない、非公式の物です。L Harness のプログラムは含んでいません。Makuake、Instagram などの名前は例として出しているだけで、各社とも関係ありません。
 
 ![画面下のメニューの例(上が公開前、下が公開中)](docs/sample-menu.png)
