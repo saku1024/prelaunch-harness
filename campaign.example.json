@@ -1,0 +1,55 @@
+{
+  "product_name": "たためる焚き火台サンプル",
+  "brand_name": "サンプル工房",
+  "site_name": "Makuake",
+  "launch_at": "2027-01-12T12:00",
+  "signup_url": "https://example.com/signup",
+  "teaser_url": "https://example.com/teaser",
+  "project_url": "https://example.com/project",
+  "sns_url": "https://example.com/instagram",
+  "sns_name": "Instagram",
+  "menu_photo": "",
+  "message_images": {},
+  "menu_title": "",
+  "pain_scene": "キャンプの片付けで",
+  "pain": "焚き火台がかさばって車に積みにくいこと",
+  "after_state": "焚き火台をかばんに入れて帰れること",
+  "features": [
+    "厚さ3cmにたためるので、かばんの隙間に入る",
+    "工具なしで組み立てられるので、着いてすぐ火を起こせる",
+    "丸ごと水洗いできるので、すすの片付けが短く済む"
+  ],
+  "proof": "組み立ての動画と実測の寸法",
+  "story": "キャンプの帰り、車のトランクで焚き火台だけが場所を取っていました。\n片付けのたびに「もっと小さくならないか」と思ったのが始まりです。",
+  "faq": [
+    {
+      "q": "重さは?",
+      "a": "約900gです。"
+    },
+    {
+      "q": "どのくらいの長さの薪まで使えますか?",
+      "a": "40cmまでの薪を、そのまま置けます。"
+    },
+    {
+      "q": "いつ届きますか?",
+      "a": "2027年4月に発送する予定です。"
+    }
+  ],
+  "discount": "一般販売の予定価格18,000円から20%オフ(14,400円)",
+  "limit_count": "50個",
+  "present": "",
+  "behind_story": "最初の試作は、組み立てに30分かかりました。何度も作り直して、いまは工具なしで3分です。",
+  "progress_note": "試作は3回。組み立てが3分で済むまで、留め具の形を作り直しました。",
+  "update_note": "最終の試作品の検査が終わり、準備はほぼ整いました。",
+  "notify_before_minutes": 15,
+  "scenario_time": "19:00",
+  "broadcast_time": "12:00",
+  "sns_days": "火,金,日",
+  "targets": {
+    "goal_amount": 3000000,
+    "avg_amount": 15000,
+    "support_rate": 0.05,
+    "multiplier": 2.5,
+    "cost_per_friend": 300
+  }
+}

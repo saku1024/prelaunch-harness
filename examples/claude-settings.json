@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(~/.prelaunch-harness/**)",
+      "mcp__line-harness__send_message",
+      "mcp__line-harness__broadcast",
+      "mcp__line-harness__create_scenario",
+      "mcp__line-harness__manage_broadcasts",
+      "mcp__line-harness__manage_rich_menus"
+    ]
+  }
+}

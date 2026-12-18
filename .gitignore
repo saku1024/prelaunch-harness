@@ -1,0 +1,16 @@
+out/
+campaign.json
+connect.json
+__pycache__/
+*.pyc
+.env
+.env.*
+.claude/settings.json
+.claude/settings.local.json
+.DS_Store
+Thumbs.db
+# 利用者が置く商品写真・通に付ける画像(見本の画像だけは残す)
+*.jpg
+*.jpeg
+*.png
+!docs/*.png
