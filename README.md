@@ -1,6 +1,6 @@
 # 事前集客LINEハーネス
 
-クラウドファンディングの公開日と商品の情報を答えると、LINE の事前集客の下書き一式を作るハーネスです(Claude Code への指示書・手順書と、下書きを作るプログラムの一式)。
+クラウドファンディングの公開日と商品の情報を答えると、LINE の事前集客の下書き一式を作るハーネスです(Claude Code や Codex などの AI のツールへの指示書・手順書と、下書きを作るプログラムの一式)。
 作った下書きは L Harness に登録して使います。L Harness は LINE公式アカウントの配信を管理する、無料で公開されている OSS です(LINE とは別の作者の物です)。
 L Harness の用意と、最後の管理画面での操作(有効化、日時の設定、表示)は、ご自身で行います。
 
@@ -14,7 +14,7 @@ L Harness の用意と、最後の管理画面での操作(有効化、日時の
 
 ## 最初にやる順番
 
-1. **Python と pillow を入れる**([入れ方](#入れ方))。Claude Code を使う場合は、その入れ方も同じ所にあります。Claude Code は、デスクトップアプリで使うのがおすすめです
+1. **Python と pillow を入れる**([入れ方](#入れ方))。Claude Code を使う場合は、その入れ方も同じ所にあります。Claude Code は、デスクトップアプリで使うのがおすすめです。Codex や Antigravity を使う場合は、[Claude Code 以外の AI のツールを使う場合](#claude-code-以外の-ai-のツールを使う場合)を見てください
 2. **見本で `plan` を試す**。`python harness.py plan campaign.example.json` を実行して、`out` フォルダにできた `plan.md` を開く(通信はしません。L Harness も鍵もまだ要りません)。見本は話の材料も書いてあるので、通は13通で出ます(材料の3項目を空にすると10通)。「見本の仮の URL が残っています」とも出ますが、見本なのでそれで正常です
 3. **L Harness を用意する**([L Harness を最初から用意する手順](docs/setup-lharness.md))
 4. **接続の設定をする**([接続の設定](#接続の設定登録するときだけ))
@@ -66,14 +66,14 @@ L Harness の用意と、最後の管理画面での操作(有効化、日時の
   - このハーネスの文は1人に最大13通です(文だけの場合。画像を付けると、その分増えます)。無料のプランは**約15人分で上限**になります
   - 人を集めるなら、有料のプランが要ります。月5,000円(税別)のライトプランで、月5,000通です
   - 2026年12月に [LINE 公式の料金ページ](https://www.lycbiz.com/jp/service/line-official-account/plan/)で確かめた数字です。料金と通数は変わることがあるので、始める前に見てください
-- **Claude Code は、有料のプラン(Pro、Max など)が要ります。** 無料のプランでは使えません(2026年12月に[公式の説明](https://code.claude.com/docs/ja/setup)と [Claude の料金のページ](https://claude.com/pricing)で確認)。金額は変わることがあるので、料金のページで確かめてください。Claude Code を使わずに、命令を自分で打つこともできます
+- **Claude Code は、有料のプラン(Pro、Max など)が要ります。** 無料のプランでは使えません(2026年12月に[公式の説明](https://code.claude.com/docs/ja/setup)と [Claude の料金のページ](https://claude.com/pricing)で確認)。金額は変わることがあるので、料金のページで確かめてください。Claude Code の代わりに [Codex などを使う](#claude-code-以外の-ai-のツールを使う場合)ことも、命令を自分で打つこともできます
 - **L Harness のクラウド版(運営している会社のサーバーで動く版)は、Google アカウントで登録します。** 2026年12月に[クラウド版のページ](https://theharness.cloud/line)を見た時は、利用料が0円の先着の枠があり、カードの登録は要らないと書かれていました。枠と条件は変わることがあるので、料金と利用規約は公式のページで確かめてください
 
 ### 用意する物
 
 - LINE公式アカウント(配信料は各自の契約)
 - [L Harness](https://github.com/Shudesu/line-harness-oss) の環境。まだ無い場合は [L Harness を最初から用意する手順](docs/setup-lharness.md) から始めてください。クラウド版(運営している会社のサーバーで動く版。自分でサーバーを用意しなくて済みます)を使う場合は、運営している会社の利用規約と料金を確かめてください
-- [Claude Code](https://claude.com/claude-code)(文で頼むと、パソコンの中の作業を進めてくれる AI のツール。使わずに、命令を自分で打つこともできます)
+- [Claude Code](https://claude.com/claude-code)(文で頼むと、パソコンの中の作業を進めてくれる AI のツール。[Codex など](#claude-code-以外の-ai-のツールを使う場合)でも使えます。AI のツールを使わずに、命令を自分で打つこともできます)
 - Python 3.10 以上(プログラムを動かすための無料のソフト)と、画像を作る部品 `pillow`
 - 次の4つのページの URL(`https://` で始まるもの)。空欄があると登録できません
 
@@ -174,7 +174,26 @@ Claude Code の公式の説明にある手順です(2026年12月に確認)。う
 - Claude Code は命令を実行したりファイルを作ったりする前に、許可を聞いてくることがあります。内容を読んで、よければ許可します
 - 日程表と下書きは `out` フォルダの `plan.md` にできます。メモ帳などで開けます
 
-Claude Code を使わない場合は、`campaign.example.json` を `campaign.json` にコピーして書き換え、順に実行します。
+### Claude Code 以外の AI のツールを使う場合
+
+このフォルダをそのツールで開き、「事前集客を手伝って」と話しかけます。フォルダにある `AGENTS.md` に、手順書(`.claude/skills/prelaunch-harness/SKILL.md`)を読んで進めるよう書いてあります。
+
+| ツール | 確かめたこと(2026年12月) |
+|---|---|
+| Codex | Windows のコマンド版(0.177.4)で、質問が始まることと、`plan` で日程表・文の下書き・メニュー画像ができることを確かめました。L Harness への登録と、デスクトップアプリでは確かめていません |
+| Antigravity | 実際には動かしていません。[公式の説明](https://antigravity.google/docs/ide/rules)に、開いたフォルダの `AGENTS.md` を自動で読むと書かれています |
+
+質問が始まらない時は、次の文を貼ってください。
+
+```
+.claude/skills/prelaunch-harness/SKILL.md を読んで、その手順で事前集客を手伝って
+```
+
+料金と使えるプランはツールごとに違うので、それぞれの公式のページで確かめてください。
+
+### AI のツールを使わない場合
+
+`campaign.example.json` を `campaign.json` にコピーして書き換え、順に実行します。
 
 ```
 python harness.py plan campaign.json
